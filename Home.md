@@ -1,1 +1,1 @@
-[2016/3/5の勉強会前にやったことメモ](https://github.com/hashimoto-attsu/twitter_clone/wiki/2016-3-5-%E3%81%AE%E5%8B%89%E5%BC%B7%E4%BC%9A%E5%89%8D%E3%81%AB%E3%82%84%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%A1%E3%83%A2)
+[2016/3/5の勉強会前にやったことメモ](https://github.com/hashimoto-attsu/twitter_clone/wiki/2016%E5%B9%B43%E6%9C%885%E6%97%A5%E3%81%AE%E5%8B%89%E5%BC%B7%E4%BC%9A%E5%89%8D%E3%81%AB%E3%82%84%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%A1%E3%83%A2)
